@@ -1,6 +1,7 @@
 name: Deploy personal website to GitHub Pages
 on:
-  # Manual only until the site is ready to publish; add `push: branches: [main]` back to auto-deploy.
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
